@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anthropic Pauses Its Next Model, AWS Rebuilds the Dev Toolbox &mdash; Daily Tech News &middot; ScribNet</title>
+  <meta name="description" content="">
+  <link rel="canonical" href="https://scribnet.io/episodes/anthropic-pauses-its-next-model-aws-rebuilds-the-dev-toolbox-2026-12-01.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=nav2">
+<!-- PWA: installable home-screen app -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#05070c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ScribNet">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c5cff'/><stop offset='1' stop-color='%2338bdf8'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><text x='50' y='71' font-size='62' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>S</text></svg>">
+<!-- Analytics: Umami (cookieless, no consent banner) -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="025bed5c-dced-450a-a701-95f7cd065922"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ScribNet">
+  <meta property="og:title" content="Anthropic Pauses Its Next Model, AWS Rebuilds the Dev Toolbox &mdash; Daily Tech News">
+  <meta property="og:description" content="">
+  <meta property="og:url" content="https://scribnet.io/episodes/anthropic-pauses-its-next-model-aws-rebuilds-the-dev-toolbox-2026-12-01.html">
+  <meta property="og:image" content="https://scribnet.io/podcast-cover.webp">
+  <meta property="article:published_time" content="2026-12-01">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anthropic Pauses Its Next Model, AWS Rebuilds the Dev Toolbox &mdash; Daily Tech News">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="https://scribnet.io/podcast-cover.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "Anthropic Pauses Its Next Model, AWS Rebuilds the Dev Toolbox",
+  "description": "",
+  "datePublished": "2026-12-01",
+  "duration": "PT6M28S",
+  "url": "https://scribnet.io/episodes/anthropic-pauses-its-next-model-aws-rebuilds-the-dev-toolbox-2026-12-01.html",
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "contentUrl": "https://scribnet.io/audio/anthropic-pauses-its-next-model-aws-rebuilds-the-dev-toolbox-2026-12-01.mp3",
+    "encodingFormat": "audio/mpeg"
+  },
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Daily Tech News",
+    "url": "https://scribnet.io/podcast.html"
+  }
+}
+  </script>
+  <style>
+    .ep-hero { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem 0; }
+    .ep-hero .eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--muted); margin-bottom: 0.9rem; }
+    .ep-hero h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); font-weight: 800;
+      letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1rem; }
+    .ep-hero .subtitle { color: var(--muted); font-size: 1.02rem; line-height: 1.6; }
+    .ep-player { max-width: 860px; margin: 2rem auto 0; padding: 0 1.25rem; }
+    .ep-player-card { display: flex; gap: 1.25rem; align-items: center;
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 20px; padding: 1.25rem; }
+    .ep-player-card img { width: 96px; height: 96px; border-radius: 16px; flex: none; }
+    .ep-player-card audio { width: 100%; margin-top: 0.6rem; }
+    .ep-player-meta { font-size: 0.82rem; color: var(--muted); }
+    .ep-player-body { flex: 1; min-width: 0; }
+    .ep-section { max-width: 860px; margin: 2.5rem auto 0; padding: 0 1.25rem; }
+    .ep-section h2 { font-size: 1.25rem; font-weight: 800; margin-bottom: 1rem;
+      letter-spacing: -0.01em; }
+    .ep-topics { list-style: none; padding: 0; display: grid; gap: 0.7rem; }
+    .ep-topics li { background: rgba(255,255,255,0.025);
+      border: 1px solid rgba(255,255,255,0.07); border-radius: 12px;
+      padding: 0.8rem 1rem; font-size: 0.94rem; line-height: 1.55; }
+    .ep-transcript p { line-height: 1.75; margin-bottom: 1rem; font-size: 0.97rem;
+      color: #d7dce6; }
+    .ep-transcript .spk { font-weight: 700; }
+    .ep-transcript .spk.alex { color: #7c8cff; }
+    .ep-transcript .spk.jordan { color: #34d399; }
+    .ep-nav { max-width: 860px; margin: 3rem auto 0; padding: 0 1.25rem 3rem;
+      display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .ep-nav a { font-weight: 700; font-size: 0.92rem; }
+    .ep-nav .dim { color: var(--muted); font-weight: 400; }
+    @media (max-width: 560px) {
+      .ep-player-card { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="topnav">
+      <a class="topnav-brand" href="/" aria-label="ScribNet home">
+        <span class="topnav-badge">S</span><span>scribnet.io</span>
+      </a>
+      <nav class="topnav-links" aria-label="Site">
+      <a href="/apps.html">Apps</a>
+      <a href="/podcast.html" aria-current="page">Podcast</a>
+      <a href="/guides.html">Guides</a>
+      <a href="/prompts.html">Prompts</a>
+      <a href="/uses.html">Uses</a>
+      <a href="/homelab.html">Homelab</a>
+      </nav>
+    </header>
+    <div class="ep-hero">
+      <div class="eyebrow">Daily Tech News &mdash; December 01, 2026</div>
+      <h1>Anthropic Pauses Its Next Model, AWS Rebuilds the Dev Toolbox</h1>
+      <p class="subtitle"></p>
+    </div>
+
+    <div class="ep-player">
+      <div class="ep-player-card">
+        <img src="/podcast-cover.webp" alt="Daily Tech News cover art">
+        <div class="ep-player-body">
+          <div class="ep-player-meta">December 01, 2026 &middot; 6:28 &middot; with Alex &amp; Jordan</div>
+          <audio controls preload="none" src="https://scribnet.io/audio/anthropic-pauses-its-next-model-aws-rebuilds-the-dev-toolbox-2026-12-01.mp3"></audio>
+        </div>
+      </div>
+    </div>
+
+    <section class="ep-section" aria-label="In this episode">
+      <h2>In this episode</h2>
+      <ul class="ep-topics">
+<li>**Anthropic delays pretraining of its next frontier model by at least six weeks (Nov 30)**: Start pushed from November to January; 100+ staff reassigned to safety and security; Amodei essay frames it as a deliberate, public slowdown. Fresh — Nov 30 episode covered only Anthropic&#x27;s index debut and IPO rebound.</li>
+<li>**Anthropic clarifies its AI did not break encryption (Nov 30–Dec 1)**: Claude found a theoretical weakness in the math behind post-quantum standards ML-KEM and ML-DSA; Anthropic says the standards are not broken. Fresh angle on the post-quantum story.</li>
+<li>**AWS re:Invent 2026 opens (Nov 30)**: Developer keynote — rebuilt Amplify (code to live URL in under a minute, flat-rate plans from $20/month), shared Kiro Crews (team-wide agent memory and skills), Project C2 (agents plus automated reasoning to catch bugs the best models miss, gated preview); AWS Quick Docs preview in December, Sheets and Slides in January 2027. CEO keynote later today, Dec 1, with Sam Altman attending. Fresh — not covered in prior episodes.</li>
+<li>**Nvidia tightens chip tracking; Huang faces House committees (Nov 30–Dec 1)**: Overseas specialized GPU cloud providers must deploy chip location verification tools; new Chief Compliance Officer role; Huang closed-door deposition before three House committees today. Fresh follow-up — Nov 27–28 episodes covered only the shipment pause and Blackwell chips in China.</li>
+<li>**Security roundup (Nov 30–Dec 1)**: easyDNS breach (~100,000 users; ~750 AWS keys and ~28,941 unsalted SHA-256 password hashes stolen via a compromised internal monitoring system); React2Keys campaign exploits React2Shell to steal 50,000+ credentials from 19,000+ servers; FBI unveils Countershift initiative against AI-powered cyber threats; JERA breach and Cook County court cyberattack as context. Fresh — not covered in prior episodes.</li>
+<li>**Quick hits**: Google reverses AI training policy with a separate search-history opt-out control; Apple partners with AP, BBC, CNN, Guardian, Washington Post and others for Siri AI news; Oracle reportedly buying $40B of Nvidia chips (~400,000 GB200) for OpenAI&#x27;s Stargate data center in Abilene, Texas; China places legged robots and related AI software under export licensing, effective Dec 29; Anthropic shares join major US indices today.</li>
+      </ul>
+    </section>
+
+    <section class="ep-section ep-transcript" aria-label="Full transcript">
+      <h2>Full transcript</h2>
+<p><span class="spk alex">Alex:</span> Good morning, and welcome to Daily Tech News. It is Tuesday, December first, twenty twenty-six, and the biggest story of the day is Anthropic pressing pause on its own future.</p>
+<p><span class="spk jordan">Jordan:</span> Anthropic says it is delaying pretraining of its next big model by at least six weeks, pushing the start from November into January, and moving more than one hundred people onto safety and security work instead.</p>
+<p><span class="spk alex">Alex:</span> The announcement came in an essay from chief executive Dario Amodei, and the framing matters. Anthropic is not saying the model failed a test. It is saying it wants more time to be sure the model meets its own safety bar before training even begins. That is a deliberate slowdown, in public, from a company that went public just last month.</p>
+<p><span class="spk jordan">Jordan:</span> And it lands the same week Anthropic had to clean up a very different kind of scare. Its researchers used Claude to find a theoretical weakness in the math behind two post-quantum encryption standards, M L K E M and M L D S A. Headlines started suggesting A I had broken encryption. Anthropic clarified, plainly, that it had not. The standards are not broken, and your encrypted data is not suddenly readable.</p>
+<p><span class="spk alex">Alex:</span> Right, and that distinction is the whole story. Finding a theoretical weakness years before quantum computers could exploit it is exactly what post-quantum research is for. Anthropic is now doing both things at once, slowing its own training run and insisting the encryption sky is not falling.</p>
+<p><span class="spk jordan">Jordan:</span> So the question for the rest of the industry is whether anyone follows. If the pause becomes a pattern, the race to the next model starts to look very different.</p>
+<p><span class="spk alex">Alex:</span> Speaking of races, Amazon just opened A W S re Invent in Las Vegas, and the opening keynote was all about what happens after the model is built.</p>
+<p><span class="spk jordan">Jordan:</span> Yes, the developer keynote on Monday night had no new model at all. Instead, Amazon rebuilt Amplify, its web app platform, so a developer can go from code to a live U R L in under a minute, with hosting, a database, and sign-in in one place. Pricing changed too, with flat-rate plans starting at twenty dollars a month.</p>
+<p><span class="spk alex">Alex:</span> Then there is Kiro, Amazon&#x27;s A I coding tool. Shared Kiro Crews let a whole team work from one persistent crew of agents that keeps its memory, skills, and schedules between sessions. A fix one person teaches the crew becomes a skill the whole team can use.</p>
+<p><span class="spk jordan">Jordan:</span> And the most interesting of the three is Project C two, short for Project Code Confidence. It pairs A I agents with automated reasoning, the branch of computer science that uses mathematical proof to verify how software behaves, to catch the rare bugs the best models miss. It is in gated preview for a limited number of customers, but the idea is the tell. Amazon is selling trust in agent-written code, not just speed.</p>
+<p><span class="spk alex">Alex:</span> Amazon also pushed Quick, its new A I productivity suite, with Quick Docs in preview this month and Quick Sheets and Quick Slides coming in January. The C E O keynote is later today, with OpenAI&#x27;s Sam Altman on the guest list, so expect more before the week is out.</p>
+<p><span class="spk jordan">Jordan:</span> Now to Nvidia, where the compliance screws are tightening. On Monday, Nvidia said it is expanding its national security and export control programs, and it is requiring overseas specialized G P U cloud providers to deploy chip location verification tools.</p>
+<p><span class="spk alex">Alex:</span> Nvidia paused server shipments to four Southeast Asian countries last week, and Bloomberg reported restricted Blackwell chips running in a Chinese data center. Now the company is creating a new chief compliance officer role and making location tracking a condition of doing business for overseas cloud providers.</p>
+<p><span class="spk jordan">Jordan:</span> And the timing is not a coincidence. Jensen Huang sits for a closed-door deposition before three House committees today, December first. The message from Washington and from Nvidia itself is converging. The chips are the leverage, and both sides are now building the paperwork to prove where they are.</p>
+<p><span class="spk alex">Alex:</span> Let us turn to security, because the roundup today is heavy. First, Canadian domain registrar easyDNS disclosed a breach that hit roughly one hundred thousand users. Attackers got in through an internal monitoring system on November twenty-fifth, then copied customer data and stole around seven hundred fifty Amazon Web Services keys, plus nearly twenty-nine thousand unsalted password hashes from its mail service.</p>
+<p><span class="spk jordan">Jordan:</span> Without salt, those hashes are far easier to crack offline, so anyone with an easyMail password should change it and check whether it was reused anywhere else. And the A W S keys are the bigger blast radius, because those keys can unlock cloud infrastructure far beyond one registrar.</p>
+<p><span class="spk alex">Alex:</span> Then there is React two Keys, a credential theft campaign researchers at CloudSEK documented today. It exploited React two Shell, the critical flaw in React Server Components, to steal more than fifty thousand credentials from over nineteen thousand servers, including cloud keys, database passwords, A I service tokens, and payment credentials.</p>
+<p><span class="spk jordan">Jordan:</span> Patching React two Shell is necessary, but it is not enough, because the stolen credentials are already out there. If your stack runs Next dot J S or React Server Components, rotate the secrets, do not just upgrade the package.</p>
+<p><span class="spk alex">Alex:</span> And the F B I is getting into the fight directly, unveiling an initiative called Countershift to defend against A I-powered cyber threats. Washington is now treating A I as both the weapon and the shield, and building a program around that.</p>
+<p><span class="spk jordan">Jordan:</span> A few quick hits before we wrap. Google reversed its A I training policy and will add a separate control that lets you keep your search history while opting out of letting it train future models.</p>
+<p><span class="spk alex">Alex:</span> Apple announced news partnerships with the A P, the B B C, C N N, The Guardian, The Washington Post, and others, so Siri A I can reference real reporting in its answers.</p>
+<p><span class="spk jordan">Jordan:</span> Oracle is reportedly spending forty billion dollars on Nvidia chips, around four hundred thousand G B two hundred chips, for OpenAI&#x27;s Stargate data center in Abilene, Texas.</p>
+<p><span class="spk alex">Alex:</span> China placed legged robots and related A I software under export licensing controls, effective December twenty-ninth.</p>
+<p><span class="spk jordan">Jordan:</span> And Anthropic shares join major U S indices today, the next step in its very fast life as a public company.</p>
+<p><span class="spk alex">Alex:</span> So here is the thread running through today. Anthropic is slowing down to get safety right, Amazon is building the tools to trust what agents produce, Nvidia is building the controls to prove where its chips are, and the attackers are already using A I to steal the keys to the whole stack. The industry is growing up in public, and it is happening all at once.</p>
+<p><span class="spk jordan">Jordan:</span> That is the news for Tuesday, December first. We will be back tomorrow morning with whatever the C E O keynote brings, and whatever else the week throws at us. Thanks for listening.</p>
+    </section>
+
+    <nav class="ep-nav" aria-label="More episodes">
+      <span><span class="dim">&larr; Newer: none</span></span>
+      <span><a href="/podcast.html">All episodes</a></span>
+      <span><a href="/episodes/crowdstrikes-44b-zscaler-deal-openai-countersues-apple-2026-11-30.html" rel="next">Older &rarr;: CrowdStrike&#x27;s $44B Zscaler Deal, OpenAI Countersues Apple</a></span>
+    </nav>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> ScribNet &mdash; scribnet.io</p>
+    <a class="gh-link" href="https://github.com/scribnetai" target="_blank" rel="noopener" aria-label="ScribNet on GitHub">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>@scribnetai</span>
+    </a>
+    <a class="gh-link" href="https://instagram.com/scribnet.ai" target="_blank" rel="noopener" aria-label="ScribNet on Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      <span>@scribnet.ai</span>
+    </a>
+    <nav class="foot-links"><a href="/apps.html">Apps</a><a href="/uses.html">Uses</a><a href="/homelab.html">Homelab</a><a href="/guides.html">Guides</a><a href="/prompts.html">Prompts</a></nav>
+    <p>Built by ScribNet + <span class="grad">Sparky</span>.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
