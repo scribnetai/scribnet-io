@@ -73,6 +73,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://scribnet.io/episodes/nsa-rushes-post-quantum-shift-parents-sue-google-over-gemini-2026-12-03.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scribnet.io/episodes/nvidia-and-spacex-take-ai-to-orbit-aws-locks-down-agents-2026-12-02.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
