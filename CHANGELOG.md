@@ -1,3 +1,7 @@
+## 2026-12-04 — Weekly build log update
+
+- Added 4 entries to the homepage build log (Nov 28 – Dec 4): SE Command Center briefings and three Battlecards updates (Nutanix Element, AWS VPC SSE Connect, AWS Blast Radius / Marketplace scale).
+
 ## Dec 4, 2026 — Token usage data refresh (auto)
 
 - Token usage data refreshed: 7,138,224 total tokens (3,700,004 local / 3,438,220 cloud); Muse weekly usage now 18% (was 12%).
