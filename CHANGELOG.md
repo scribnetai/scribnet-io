@@ -1,3 +1,7 @@
+## Dec 5, 2026 — Token usage data refresh (auto)
+
+- Token usage total is now 7,138,224 (3,700,004 local / 3,438,220 cloud); Muse weekly usage rose to 23% (resets Dec 7, 11:57 PM ET).
+
 ## 2026-12-04 — Weekly build log update
 
 - Added 4 entries to the homepage build log (Nov 28 – Dec 4): SE Command Center briefings and three Battlecards updates (Nutanix Element, AWS VPC SSE Connect, AWS Blast Radius / Marketplace scale).
