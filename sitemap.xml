@@ -73,6 +73,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://scribnet.io/episodes/nsa-weighs-crypto-research-curbs-as-hashicorp-keys-leak-2026-12-08.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scribnet.io/episodes/exchange-zero-day-hits-outlook-ai-labs-admit-crypto-flaws-2026-12-07.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
