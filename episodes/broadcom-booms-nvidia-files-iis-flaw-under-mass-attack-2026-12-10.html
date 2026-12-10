@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Broadcom Booms, Nvidia Files, IIS Flaw Under Mass Attack &mdash; Daily Tech News &middot; ScribNet</title>
+  <meta name="description" content="">
+  <link rel="canonical" href="https://scribnet.io/episodes/broadcom-booms-nvidia-files-iis-flaw-under-mass-attack-2026-12-10.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=nav2">
+<!-- PWA: installable home-screen app -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#05070c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ScribNet">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c5cff'/><stop offset='1' stop-color='%2338bdf8'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><text x='50' y='71' font-size='62' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>S</text></svg>">
+<!-- Analytics: Umami (cookieless, no consent banner) -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="025bed5c-dced-450a-a701-95f7cd065922"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ScribNet">
+  <meta property="og:title" content="Broadcom Booms, Nvidia Files, IIS Flaw Under Mass Attack &mdash; Daily Tech News">
+  <meta property="og:description" content="">
+  <meta property="og:url" content="https://scribnet.io/episodes/broadcom-booms-nvidia-files-iis-flaw-under-mass-attack-2026-12-10.html">
+  <meta property="og:image" content="https://scribnet.io/podcast-cover.webp">
+  <meta property="article:published_time" content="2026-12-10">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Broadcom Booms, Nvidia Files, IIS Flaw Under Mass Attack &mdash; Daily Tech News">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="https://scribnet.io/podcast-cover.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "Broadcom Booms, Nvidia Files, IIS Flaw Under Mass Attack",
+  "description": "",
+  "datePublished": "2026-12-10",
+  "duration": "PT8M14S",
+  "url": "https://scribnet.io/episodes/broadcom-booms-nvidia-files-iis-flaw-under-mass-attack-2026-12-10.html",
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "contentUrl": "https://scribnet.io/audio/broadcom-booms-nvidia-files-iis-flaw-under-mass-attack-2026-12-10.mp3",
+    "encodingFormat": "audio/mpeg"
+  },
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Daily Tech News",
+    "url": "https://scribnet.io/podcast.html"
+  }
+}
+  </script>
+  <style>
+    .ep-hero { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem 0; }
+    .ep-hero .eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--muted); margin-bottom: 0.9rem; }
+    .ep-hero h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); font-weight: 800;
+      letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1rem; }
+    .ep-hero .subtitle { color: var(--muted); font-size: 1.02rem; line-height: 1.6; }
+    .ep-player { max-width: 860px; margin: 2rem auto 0; padding: 0 1.25rem; }
+    .ep-player-card { display: flex; gap: 1.25rem; align-items: center;
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 20px; padding: 1.25rem; }
+    .ep-player-card img { width: 96px; height: 96px; border-radius: 16px; flex: none; }
+    .ep-player-card audio { width: 100%; margin-top: 0.6rem; }
+    .ep-player-meta { font-size: 0.82rem; color: var(--muted); }
+    .ep-player-body { flex: 1; min-width: 0; }
+    .ep-section { max-width: 860px; margin: 2.5rem auto 0; padding: 0 1.25rem; }
+    .ep-section h2 { font-size: 1.25rem; font-weight: 800; margin-bottom: 1rem;
+      letter-spacing: -0.01em; }
+    .ep-topics { list-style: none; padding: 0; display: grid; gap: 0.7rem; }
+    .ep-topics li { background: rgba(255,255,255,0.025);
+      border: 1px solid rgba(255,255,255,0.07); border-radius: 12px;
+      padding: 0.8rem 1rem; font-size: 0.94rem; line-height: 1.55; }
+    .ep-transcript p { line-height: 1.75; margin-bottom: 1rem; font-size: 0.97rem;
+      color: #d7dce6; }
+    .ep-transcript .spk { font-weight: 700; }
+    .ep-transcript .spk.alex { color: #7c8cff; }
+    .ep-transcript .spk.jordan { color: #34d399; }
+    .ep-nav { max-width: 860px; margin: 3rem auto 0; padding: 0 1.25rem 3rem;
+      display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .ep-nav a { font-weight: 700; font-size: 0.92rem; }
+    .ep-nav .dim { color: var(--muted); font-weight: 400; }
+    @media (max-width: 560px) {
+      .ep-player-card { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="topnav">
+      <a class="topnav-brand" href="/" aria-label="ScribNet home">
+        <span class="topnav-badge">S</span><span>scribnet.io</span>
+      </a>
+      <nav class="topnav-links" aria-label="Site">
+      <a href="/apps.html">Apps</a>
+      <a href="/podcast.html" aria-current="page">Podcast</a>
+      <a href="/guides.html">Guides</a>
+      <a href="/prompts.html">Prompts</a>
+      <a href="/uses.html">Uses</a>
+      <a href="/homelab.html">Homelab</a>
+      </nav>
+    </header>
+    <div class="ep-hero">
+      <div class="eyebrow">Daily Tech News &mdash; December 10, 2026</div>
+      <h1>Broadcom Booms, Nvidia Files, IIS Flaw Under Mass Attack</h1>
+      <p class="subtitle"></p>
+    </div>
+
+    <div class="ep-player">
+      <div class="ep-player-card">
+        <img src="/podcast-cover.webp" alt="Daily Tech News cover art">
+        <div class="ep-player-body">
+          <div class="ep-player-meta">December 10, 2026 &middot; 8:14 &middot; with Alex &amp; Jordan</div>
+          <audio controls preload="none" src="https://scribnet.io/audio/broadcom-booms-nvidia-files-iis-flaw-under-mass-attack-2026-12-10.mp3"></audio>
+        </div>
+      </div>
+    </div>
+
+    <section class="ep-section" aria-label="In this episode">
+      <h2>In this episode</h2>
+      <ul class="ep-topics">
+<li>**Broadcom blowout quarter vs. Fed hike (Dec 9)**: Fiscal Q4 revenue $35.44B, up 97% YoY; AI semiconductor revenue $22.3B, up 245%; Q1 FY2027 guide ~$38.7B with ~$26B AI chips; Hock Tan raised FY2027 AI chip outlook $115B to $125B; infrastructure software (VMware) up 28% to $8.91B; $20B buyback, dividend up 11%. Same day, the Fed hiked 25 bps to 4.00-4.25% unanimously and signaled more tightening in 2027 — Asian chip shares rallied overnight while US futures slipped. Fresh — Broadcom/Fed were only a forward-watch item on Dec 7.</li>
+<li>**Nvidia files delayed 10-Q; Huang on $1 salary (Dec 9)**: Filed under an hour before the extended SEC deadline; Huang base salary cut to $1 through fiscal 2028, no cash bonus or new equity, forfeited up to $189M in unvested equity on his brief resignation, returned Nov 23; SEC/DOJ/Commerce/state probes into Megaspeed, export controls, Huang&#x27;s relationships and board oversight; Dec 2025 grand jury subpoena on Megaspeed disclosed; four material weaknesses in disclosure controls, no financial-statement errors; data-center financing guarantee exposure up $9.5B to $118B, no payments made; quarterly net income over $65B on ~$115.8B revenue. Fresh — Dec 9 ep covered only the SDNY Megaspeed-reseller charges.</li>
+<li>**NemesIIS mass exploitation (Dec 9)**: CVE-2026-142748, CVSS 9.8, unauthenticated RCE in IIS/ASP.NET .NET Framework; exploitation began Dec 9, about a day after Microsoft&#x27;s December Patch Tuesday fix; Huntress saw activity on 1,579 IIS servers at ~1,437 organizations by 21:00 UTC — mostly recon checks, some web shells, XMRig miners, cloud-credential hunting; CISA KEV Dec 9 with Dec 12 federal deadline. New angle — Dec 9 ep covered only the AI-assisted discovery and patch, before exploitation.</li>
+<li>**HashiCorp suspends HCP Terraform after breach (Dec 9)**: Confirmed unauthorized access to hosted HCP Terraform (formerly Terraform Cloud), services suspended to contain it, no restoration date, no statement on customer-data access or entry vector, no stated link to the Dec 5 GitHub/CI compromise; self-hosted Terraform/Vault and self-managed Packer/Boundary/Consul/Nomad unaffected. Escalation — Dec 8 ep covered only the GitHub signing-key exposure.</li>
+<li>**CIA reportedly briefs US AI labs on China; Beijing responds (Dec 8-9)**: Washington Post reports a new CIA unit shares top-secret intelligence/analysis on Chinese AI progress and targeting with leading US labs; officials named OpenAI, Anthropic, Google, Meta, xAI, but participation and detail unconfirmed, CIA declined comment, Congress reportedly notified; China foreign ministry spokesperson Mao Ning said Dec 9 Beijing is &quot;gravely concerned,&quot; accused US agencies of stealing trade secrets, and objected to AI chip export-control bills (AI Overwatch, Chip Security, MATCH, Remote Access Security acts) folded into the FY2027 NDAA drafts, incl. blocking Blackwell-class exports to China for at least 18 months. Fresh.</li>
+<li>**Quick hits**: OpenAI testing outbound phone calls for its Dots agent with a small group (Dec 9) — Dot always discloses it is an AI assistant; no launch date, pricing, or call-approval flow disclosed. Exa raised $500M at a $7B valuation for agent-focused search, seven months after a $250M round.</li>
+      </ul>
+    </section>
+
+    <section class="ep-section ep-transcript" aria-label="Full transcript">
+      <h2>Full transcript</h2>
+<p><span class="spk alex">Alex:</span> Good morning, and welcome to Daily Tech News for Thursday, December tenth, twenty twenty-six. I am Alex.</p>
+<p><span class="spk jordan">Jordan:</span> And I am Jordan. Today, a chipmaker prints money while the Federal Reserve raises rates, Nvidia finally files its delayed report with its chief executive on a one dollar salary, and a Microsoft web server flaw goes from patched to mass exploited in about a day.</p>
+<p><span class="spk alex">Alex:</span> We will also get to reports that the C I A is briefing American A I labs on China. Let us start with Broadcom, because its numbers were enormous.</p>
+<p><span class="spk jordan">Jordan:</span> They really were. Broadcom reported fourth quarter revenue of thirty-five point four billion dollars on Wednesday, up ninety-seven percent from a year earlier. The engine was A I semiconductors, which brought in twenty-two point three billion dollars, up two hundred forty-five percent year over year.</p>
+<p><span class="spk alex">Alex:</span> And the guidance was just as aggressive. For the current quarter, Broadcom expects about thirty-eight point seven billion dollars in revenue, roughly double the prior year, with about twenty-six billion of that from A I chips. Chief executive Hock Tan also raised the fiscal twenty twenty-seven A I chip outlook from one hundred fifteen billion dollars to one hundred twenty-five billion dollars.</p>
+<p><span class="spk jordan">Jordan:</span> The interesting part is who is buying. Broadcom designs custom accelerators for Google, Meta, OpenAI, and Anthropic. Those custom chips are how the hyperscalers cut their cost per token compared with buying general purpose graphics processors off the shelf, and Broadcom also sells the networking chips that connect them inside the data center.</p>
+<p><span class="spk alex">Alex:</span> Its VMware based software business also grew twenty-eight percent, to just under nine billion dollars, a steadier engine under the chip boom.</p>
+<p><span class="spk jordan">Jordan:</span> All of that landed the same day the Federal Reserve raised rates by a quarter of a percentage point, to a target range of four percent to four point two five percent, in a unanimous vote, and signaled more tightening could come in twenty twenty-seven.</p>
+<p><span class="spk alex">Alex:</span> Higher rates make data center projects pricier to finance, but Broadcom showed A I demand is not collapsing, and Asian chip shares rallied overnight.</p>
+<p><span class="spk jordan">Jordan:</span> Which brings us to Nvidia, because Wednesday was deadline day there too. Nvidia filed its delayed quarterly report with the Securities and Exchange Commission, less than an hour before the extended deadline, and disclosed that chief executive Jensen Huang&#x27;s base salary has been cut to one dollar a year through fiscal twenty twenty-eight.</p>
+<p><span class="spk alex">Alex:</span> One dollar, with no cash bonus and no new equity awards in that period. Huang also forfeited unvested equity worth up to one hundred eighty-nine million dollars when he briefly resigned last month, before returning on November twenty-third. He is still a multibillionaire through his stock, but as a governance signal, it is stark.</p>
+<p><span class="spk jordan">Jordan:</span> The filing was the fuller account investors had been waiting for. Nvidia said the Securities and Exchange Commission, the Justice Department, the Commerce Department, and multiple state authorities are investigating its customer Megaspeed, its export control compliance, Huang&#x27;s relationships and decisions, and the board&#x27;s oversight of him. It also disclosed a grand jury subpoena on Megaspeed served back in December of twenty twenty-five.</p>
+<p><span class="spk alex">Alex:</span> Nvidia said its disclosure controls were not effective as of late October, citing four material weaknesses tied to senior management conduct and complaints that were never escalated, though it said those weaknesses produced no errors in its financial statements. Its exposure under guarantees helping partners finance data centers also rose to one hundred eighteen billion dollars, with no payments made so far.</p>
+<p><span class="spk jordan">Jordan:</span> The relief is that the filing is in, and the business still looks strong, with more than sixty-five billion dollars in quarterly net income. The overhang is smaller, but the probes remain.</p>
+<p><span class="spk alex">Alex:</span> Let us turn to security, where the patch window keeps getting shorter. Yesterday we told you about a serious flaw in Microsoft&#x27;s dot net framework that researchers found with help from OpenAI&#x27;s models, and that Microsoft patched in its December update. That flaw now has a name, Nemesis I I S, and attackers started exploiting it on Wednesday, about a day after the fix shipped.</p>
+<p><span class="spk jordan">Jordan:</span> The scale is the story. Security firm Huntress reported exploitation activity affecting more than one thousand five hundred Internet Information Services servers, at roughly one thousand four hundred organizations, by Wednesday evening. That is what Huntress could see, not a global total.</p>
+<p><span class="spk alex">Alex:</span> The flaw scores nine point eight out of ten, needs no login, and can be triggered by anyone who can reach a vulnerable server. Most attackers ran basic checks to confirm they could execute commands. On a smaller number of systems, they installed web shells, deployed crypto miners, or hunted for cloud credentials and application secrets.</p>
+<p><span class="spk jordan">Jordan:</span> The Cybersecurity and Infrastructure Security Agency added it to its known exploited vulnerabilities catalog on Wednesday, with a Saturday deadline for federal civilian agencies. For everyone else, patching is now a same day job, and you also need to check whether someone got in before you patched.</p>
+<p><span class="spk alex">Alex:</span> There is a second infrastructure story too. HashiCorp confirmed on Wednesday that attackers gained unauthorized access to H C P Terraform, its hosted infrastructure platform, and suspended the service to contain the breach. It has not said how they got in, whether customer data was accessed, or when service will be restored, though self hosted Terraform and Vault customers were not affected.</p>
+<p><span class="spk jordan">Jordan:</span> That follows the build system compromise we covered Tuesday, and HashiCorp has not said whether the two are linked.</p>
+<p><span class="spk alex">Alex:</span> Now to the geopolitics of A I. The Washington Post reported this week that a new C I A unit is sharing top secret intelligence and analysis on China&#x27;s A I work with leading American A I companies. Officials named OpenAI, Anthropic, Google, Meta, and Elon Musk&#x27;s xAI as the kind of firms involved, though the paper could not confirm which companies actually take part or how detailed the material is.</p>
+<p><span class="spk jordan">Jordan:</span> The briefings reportedly cover where China&#x27;s A I work is advancing or struggling, and which American technologies Chinese intelligence is targeting. The C I A declined to comment, and no company has confirmed anything on the record.</p>
+<p><span class="spk alex">Alex:</span> Beijing responded on Wednesday. Foreign ministry spokesperson Mao Ning said China is gravely concerned, accused American intelligence agencies of treating competition as a security issue and stealing trade secrets, and promised to safeguard Chinese companies&#x27; legitimate rights and interests.</p>
+<p><span class="spk jordan">Jordan:</span> At the same briefing, China objected to chip export controls written into the annual defense authorization bill in Congress, which would block exports of high end A I chips to China, including Blackwell class chips for at least eighteen months. Export controls on hardware, intelligence briefings for labs, and Beijing calling it a bid for technological monopoly.</p>
+<p><span class="spk alex">Alex:</span> Two quick hits before we go. OpenAI is testing outbound phone calls for its Dots agent, starting with a small group. Your dot would place the call on your behalf and will always disclose that it is an A I assistant. There is no launch date yet, and no word on how you approve a call first.</p>
+<p><span class="spk jordan">Jordan:</span> And Exa, which builds search for A I agents, raised five hundred million dollars at a seven billion dollar valuation.</p>
+<p><span class="spk alex">Alex:</span> So the takeaway for Thursday. The A I build out is still accelerating, Broadcom&#x27;s custom chip business is the clearest proof, and it is doing so against a Federal Reserve that is still raising rates. Nvidia&#x27;s filing removes one uncertainty while documenting several others. And a patched flaw was mass exploited within about a day, which tells you how little slack is left in the patch cycle.</p>
+<p><span class="spk jordan">Jordan:</span> Patch your web servers, check who holds your control plane, and we will see you tomorrow. Thanks for listening to Daily Tech News.</p>
+    </section>
+
+    <nav class="ep-nav" aria-label="More episodes">
+      <span><span class="dim">&larr; Newer: none</span></span>
+      <span><a href="/podcast.html">All episodes</a></span>
+      <span><a href="/episodes/anthropic-bans-crypto-attacks-microsoft-wants-ai-safety-law-2026-12-09.html" rel="next">Older &rarr;: Anthropic Bans Crypto Attacks, Microsoft Wants AI Safety Law</a></span>
+    </nav>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> ScribNet &mdash; scribnet.io</p>
+    <a class="gh-link" href="https://github.com/scribnetai" target="_blank" rel="noopener" aria-label="ScribNet on GitHub">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>@scribnetai</span>
+    </a>
+    <a class="gh-link" href="https://instagram.com/scribnet.ai" target="_blank" rel="noopener" aria-label="ScribNet on Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      <span>@scribnet.ai</span>
+    </a>
+    <nav class="foot-links"><a href="/apps.html">Apps</a><a href="/uses.html">Uses</a><a href="/homelab.html">Homelab</a><a href="/guides.html">Guides</a><a href="/prompts.html">Prompts</a></nav>
+    <p>Built by ScribNet + <span class="grad">Sparky</span>.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

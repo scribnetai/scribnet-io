@@ -73,6 +73,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://scribnet.io/episodes/broadcom-booms-nvidia-files-iis-flaw-under-mass-attack-2026-12-10.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scribnet.io/episodes/anthropic-bans-crypto-attacks-microsoft-wants-ai-safety-law-2026-12-09.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
