@@ -1,3 +1,7 @@
+## 2026-12-11 — Weekly build log update
+
+- Added 3 entries to the homepage build log (Dec 5 – Dec 11): SE Command Center briefings and two Battlecards updates (Rubrik Virtual Vault / Zscaler AI agent security, Cohesity Photon CX10K).
+
 ## Dec 11, 2026 — Token usage data refresh (auto)
 
 - Token usage data refreshed: 7,138,224 total tokens (3,700,004 local / 3,438,220 cloud); Muse weekly usage now 15% (was 11%, resets Dec 14, 11:58 PM EST).
