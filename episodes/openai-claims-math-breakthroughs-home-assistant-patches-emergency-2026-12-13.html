@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenAI Claims Math Breakthroughs, Home Assistant Patches Emergency &mdash; Daily Tech News &middot; ScribNet</title>
+  <meta name="description" content="">
+  <link rel="canonical" href="https://scribnet.io/episodes/openai-claims-math-breakthroughs-home-assistant-patches-emergency-2026-12-13.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=nav2">
+<!-- PWA: installable home-screen app -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#05070c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ScribNet">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c5cff'/><stop offset='1' stop-color='%2338bdf8'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><text x='50' y='71' font-size='62' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>S</text></svg>">
+<!-- Analytics: Umami (cookieless, no consent banner) -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="025bed5c-dced-450a-a701-95f7cd065922"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ScribNet">
+  <meta property="og:title" content="OpenAI Claims Math Breakthroughs, Home Assistant Patches Emergency &mdash; Daily Tech News">
+  <meta property="og:description" content="">
+  <meta property="og:url" content="https://scribnet.io/episodes/openai-claims-math-breakthroughs-home-assistant-patches-emergency-2026-12-13.html">
+  <meta property="og:image" content="https://scribnet.io/podcast-cover.webp">
+  <meta property="article:published_time" content="2026-12-13">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenAI Claims Math Breakthroughs, Home Assistant Patches Emergency &mdash; Daily Tech News">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="https://scribnet.io/podcast-cover.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "OpenAI Claims Math Breakthroughs, Home Assistant Patches Emergency",
+  "description": "",
+  "datePublished": "2026-12-13",
+  "duration": "PT8M17S",
+  "url": "https://scribnet.io/episodes/openai-claims-math-breakthroughs-home-assistant-patches-emergency-2026-12-13.html",
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "contentUrl": "https://scribnet.io/audio/openai-claims-math-breakthroughs-home-assistant-patches-emergency-2026-12-13.mp3",
+    "encodingFormat": "audio/mpeg"
+  },
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Daily Tech News",
+    "url": "https://scribnet.io/podcast.html"
+  }
+}
+  </script>
+  <style>
+    .ep-hero { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem 0; }
+    .ep-hero .eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--muted); margin-bottom: 0.9rem; }
+    .ep-hero h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); font-weight: 800;
+      letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1rem; }
+    .ep-hero .subtitle { color: var(--muted); font-size: 1.02rem; line-height: 1.6; }
+    .ep-player { max-width: 860px; margin: 2rem auto 0; padding: 0 1.25rem; }
+    .ep-player-card { display: flex; gap: 1.25rem; align-items: center;
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 20px; padding: 1.25rem; }
+    .ep-player-card img { width: 96px; height: 96px; border-radius: 16px; flex: none; }
+    .ep-player-card audio { width: 100%; margin-top: 0.6rem; }
+    .ep-player-meta { font-size: 0.82rem; color: var(--muted); }
+    .ep-player-body { flex: 1; min-width: 0; }
+    .ep-section { max-width: 860px; margin: 2.5rem auto 0; padding: 0 1.25rem; }
+    .ep-section h2 { font-size: 1.25rem; font-weight: 800; margin-bottom: 1rem;
+      letter-spacing: -0.01em; }
+    .ep-topics { list-style: none; padding: 0; display: grid; gap: 0.7rem; }
+    .ep-topics li { background: rgba(255,255,255,0.025);
+      border: 1px solid rgba(255,255,255,0.07); border-radius: 12px;
+      padding: 0.8rem 1rem; font-size: 0.94rem; line-height: 1.55; }
+    .ep-transcript p { line-height: 1.75; margin-bottom: 1rem; font-size: 0.97rem;
+      color: #d7dce6; }
+    .ep-transcript .spk { font-weight: 700; }
+    .ep-transcript .spk.alex { color: #7c8cff; }
+    .ep-transcript .spk.jordan { color: #34d399; }
+    .ep-nav { max-width: 860px; margin: 3rem auto 0; padding: 0 1.25rem 3rem;
+      display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .ep-nav a { font-weight: 700; font-size: 0.92rem; }
+    .ep-nav .dim { color: var(--muted); font-weight: 400; }
+    @media (max-width: 560px) {
+      .ep-player-card { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="topnav">
+      <a class="topnav-brand" href="/" aria-label="ScribNet home">
+        <span class="topnav-badge">S</span><span>scribnet.io</span>
+      </a>
+      <nav class="topnav-links" aria-label="Site">
+      <a href="/apps.html">Apps</a>
+      <a href="/podcast.html" aria-current="page">Podcast</a>
+      <a href="/guides.html">Guides</a>
+      <a href="/prompts.html">Prompts</a>
+      <a href="/uses.html">Uses</a>
+      <a href="/homelab.html">Homelab</a>
+      </nav>
+    </header>
+    <div class="ep-hero">
+      <div class="eyebrow">Daily Tech News &mdash; December 13, 2026</div>
+      <h1>OpenAI Claims Math Breakthroughs, Home Assistant Patches Emergency</h1>
+      <p class="subtitle"></p>
+    </div>
+
+    <div class="ep-player">
+      <div class="ep-player-card">
+        <img src="/podcast-cover.webp" alt="Daily Tech News cover art">
+        <div class="ep-player-body">
+          <div class="ep-player-meta">December 13, 2026 &middot; 8:17 &middot; with Alex &amp; Jordan</div>
+          <audio controls preload="none" src="https://scribnet.io/audio/openai-claims-math-breakthroughs-home-assistant-patches-emergency-2026-12-13.mp3"></audio>
+        </div>
+      </div>
+    </div>
+
+    <section class="ep-section" aria-label="In this episode">
+      <h2>In this episode</h2>
+      <ul class="ep-topics">
+<li>**OpenAI claims proofs of abc, Schanuel, and extended Riemann hypothesis (Dec 11 preprints)**: 12 preprints from an unreleased internal reasoning model; ERH formalized in Lean (1,081 modules, reportedly verified against multiple checking kernels, zero errors). No specialist sign-off yet; only parts machine-checked — framed as claimed, not settled. Fresh — not in Dec 12 ep (Astra launch).</li>
+<li>**California AI shutdown guidance + federal oversight talks (Dec 11)**: Gov. Newsom executive order directs agencies to prepare emergency-shutdown guidance and self-improving-AI metrics. Axios: US officials/labs discussing embedded national-security staff + federal sign-off before frontier deployments, stalled on researcher clearances. Business Insider: OpenAI optimistic for IPO in H1 2027.</li>
+<li>**SpaceX Colossus 3 clears Arizona zoning; Anthropic joins Nasdaq-100 (Dec 12-13)**: Cochise County 7-2 vote for $50B AI campus near Willcox. Anthropic added to Nasdaq-100 effective Dec 21 (~$12.7B passive inflows); CoreWeave removed in same rebalance.</li>
+<li>**Home Assistant emergency patch; Nabu Casa cuts remote access**: v2026.12.2 critical update swaps orjson (critical flaws, months without maintainer response) for hardened fork; cloud remote access disabled for ≤2026.12.1 until updated. MediaTek Wi-Fi AP driver flaws: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS.</li>
+<li>**HashiCorp confirms HCP Terraform customer impact; Apache 2.4.72; Vite exploited**: Small subset of HCP Terraform customers impacted, notified directly, service still suspended (follow-up to Dec 8 GitHub/signing-key breach — new fact is confirmed impact). Apache HTTP Server 2.4.72 fixes 14 flaws incl. critical HTTP/2 RCE CVE-2026-137827 and mod_ssl UAF. Vite dev-server CVE-2026-140097 exploited with Havoc C2 implant (Unit 42).</li>
+<li>**Quick hits**: Character.AI bankruptcy watchdog — data on 190M users since 2021, 100M+ may be under 18 (ages uncertain). Principal 401(k) customer access disrupted &gt;1 week after Dec 2 cyberattack. Seagate says next year&#x27;s HDD output already sold, margins tripled.</li>
+      </ul>
+    </section>
+
+    <section class="ep-section ep-transcript" aria-label="Full transcript">
+      <h2>Full transcript</h2>
+<p><span class="spk alex">Alex:</span> Good morning, and welcome to Daily Tech News for Sunday, December thirteenth, twenty twenty-six. I am Alex.</p>
+<p><span class="spk jordan">Jordan:</span> And I am Jordan. Today, Open A I claims it has cracked some of mathematics&#x27; oldest open problems, California tells its agencies to prepare an emergency off switch for dangerous A I, and Home Assistant ships an emergency patch and cuts remote access for anyone who has not updated. Plus, a fifty billion dollar A I campus clears a key vote in Arizona, and HashiCorp confirms customers were hit in its Terraform breach.</p>
+<p><span class="spk alex">Alex:</span> We start with the math claim, because if it holds up, it is extraordinary, and if it does not, it is still a fascinating test of how we verify machine reasoning. Open A I has posted twelve preprints dated December eleventh, including claimed proofs of the A B C conjecture, Schanuel&#x27;s conjecture, and the extended Riemann hypothesis.</p>
+<p><span class="spk jordan">Jordan:</span> Those are not homework problems. The A B C conjecture has been disputed for decades, Schanuel&#x27;s conjecture is about transcendental numbers, and the Riemann hypothesis family sits underneath a huge amount of number theory. So what exactly is Open A I claiming?</p>
+<p><span class="spk alex">Alex:</span> That an unreleased internal reasoning model produced these proofs, and that at least the extended Riemann hypothesis proof has been formalized in Lean, a proof checker that verifies every step by machine. One report describes a formalization with more than one thousand modules passing checking, and another says it was verified against multiple independent checking kernels with zero compilation errors.</p>
+<p><span class="spk jordan">Jordan:</span> That distinction matters. A confident paragraph from a chatbot is not a proof. A machine-checked formalization is much harder to fake, because the checker either accepts each step or it does not. But we should be careful here. There is no specialist sign-off yet, and only parts of the work are machine-checked.</p>
+<p><span class="spk alex">Alex:</span> Exactly. The honest framing is claimed proofs, not settled breakthroughs. Mathematicians still need to check whether the formal statement actually captures the real conjecture, whether hidden assumptions slipped in, and whether the parts outside the checker hold up. A proof of the wrong statement, verified perfectly, is still the wrong statement.</p>
+<p><span class="spk jordan">Jordan:</span> And that is the broader lesson for enterprise A I too. Verification is becoming the product. Generating an answer is cheap. Proving the answer, with an independent checker and an audit trail, is where the value moves. If these preprints survive scrutiny, twenty twenty-six will be remembered as the year A I stopped just helping with math and started closing century-old questions.</p>
+<p><span class="spk alex">Alex:</span> From proving A I right, to stopping A I when it goes wrong. Governor Gavin Newsom signed an executive order on December eleventh directing California agencies to prepare guidance for emergency shutdowns of dangerous A I models, along with metrics for self-improving systems.</p>
+<p><span class="spk jordan">Jordan:</span> That lands alongside reporting that United States officials and leading A I companies are privately discussing tighter federal control of frontier research, including embedding national security staff inside companies and requiring federal sign-off before frontier deployments.</p>
+<p><span class="spk alex">Alex:</span> And that federal idea is reportedly hitting a very human snag. Many top researchers would struggle to get the highest security clearances because of foreign ties or unconventional personal lives. So the government wants oversight inside the labs, but the people who understand the models may not clear the process designed to oversee them.</p>
+<p><span class="spk jordan">Jordan:</span> Meanwhile, Business Insider reports Open A I is telling I P O industry contacts it is optimistic it can go public in the first half of twenty twenty-seven. Put those together and you get the tension of the moment. The labs are becoming public-market giants at the same time governments are asking who gets to pull the plug.</p>
+<p><span class="spk jordan">Jordan:</span> Now to the build-out. Space X has cleared Arizona zoning for Colossus Three, a fifty billion dollar A I supercomputing campus near Willcox, Arizona. The Cochise County planning and zoning commission voted seven to two to approve the special-use land authorization.</p>
+<p><span class="spk alex">Alex:</span> Fifty billion dollars, for one campus, advancing through a county zoning vote. That is the scale we are at now. And it sits next to another market signal. Anthropic is set to join the Nasdaq one hundred effective December twenty-first, triggering an estimated twelve point seven billion dollars in passive fund inflows, in the same rebalance that removes A I neocloud CoreWeave.</p>
+<p><span class="spk jordan">Jordan:</span> That pairing tells a story. The model company gets index inclusion and automatic buying. The infrastructure landlord, facing margin compression and debt concerns, gets removed. Capital is still pouring into A I, but it is getting pickier about where the durable margin lives.</p>
+<p><span class="spk alex">Alex:</span> Security now, and a story that will hit close to home for a lot of homelab listeners. Home Assistant has pushed version twenty twenty-six point twelve point two as a critical security update, swapping out the orjson library, whose critical flaws researchers published after months without a maintainer response, for a hardened fork.</p>
+<p><span class="spk jordan">Jordan:</span> And Nabu Casa has disabled its cloud remote access for installs on the older version or earlier until they update. That is a strong move, and frankly the right one. Cutting remote access is annoying. Leaving thousands of homes remotely reachable through a known critical flaw is worse.</p>
+<p><span class="spk alex">Alex:</span> If you run Home Assistant, update today, and check whether remote access came back afterward. There is also a disclosure of flaws in MediaTek&#x27;s Wi-Fi access point driver covering W P A two and W P A three authentication bypass and recovery of handshake secrets, so keep router firmware on your patch list too.</p>
+<p><span class="spk jordan">Jordan:</span> On the enterprise side, HashiCorp has confirmed that a small subset of H C P Terraform customers were impacted by unauthorized access, has notified those customers directly, and says H C P Terraform remains suspended during security hardening.</p>
+<p><span class="spk alex">Alex:</span> That follows the GitHub breach we covered earlier this week, where release-signing keys and credentials were exposed. The new fact today is confirmed customer impact and a still-suspended service. If your pipelines depend on hosted Terraform, you need a plan that does not assume it comes back on your schedule.</p>
+<p><span class="spk jordan">Jordan:</span> Apache has also shipped H T T P Server version two point four point seventy-two, fixing fourteen flaws including a critical H T T P two remote code execution bug and a default-exposed mod ssl flaw, with distribution packages rolling out. And the Vite development server flaw we mentioned yesterday is now being exploited to deploy a customized Havoc command-and-control implant on network-exposed dev servers, so never publish a dev port to the internet and call it temporary.</p>
+<p><span class="spk alex">Alex:</span> Quick hits before we go. A privacy watchdog in Character dot A I&#x27;s bankruptcy says the company collected data on one hundred ninety million users since twenty twenty-one, and more than one hundred million may be under eighteen, though the ages are uncertain. Principal, one of the largest United States managers of four oh one k plans, has had customer access disrupted for more than a week after a cyberattack discovered on December second. And Seagate says next year&#x27;s hard drive output is already sold, with margins tripled, which tells you how hungry this A I build-out is for storage.</p>
+<p><span class="spk alex">Alex:</span> That is the thread through today, really. Machines claiming proofs humans have chased for a century, governments drafting shutdown plans, fifty billion dollar campuses winning zoning votes, and a home automation project cutting remote access to keep people safe. Capability is sprinting. Verification, governance, and patching are trying to keep up.</p>
+<p><span class="spk jordan">Jordan:</span> Update your Home Assistant, check your Terraform exposure, and do not expose that dev server. Thanks for listening to Daily Tech News. We will be back tomorrow morning.</p>
+<p><span class="spk alex">Alex:</span> Until then, stay curious, and stay patched.</p>
+    </section>
+
+    <nav class="ep-nav" aria-label="More episodes">
+      <span><span class="dim">&larr; Newer: none</span></span>
+      <span><a href="/podcast.html">All episodes</a></span>
+      <span><a href="/episodes/nvidia-rents-its-chips-openai-goes-day-long-airlines-breached-2026-12-12.html" rel="next">Older &rarr;: Nvidia Rents Its Chips, OpenAI Goes Day-Long, Airlines Breached</a></span>
+    </nav>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> ScribNet &mdash; scribnet.io</p>
+    <a class="gh-link" href="https://github.com/scribnetai" target="_blank" rel="noopener" aria-label="ScribNet on GitHub">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>@scribnetai</span>
+    </a>
+    <a class="gh-link" href="https://instagram.com/scribnet.ai" target="_blank" rel="noopener" aria-label="ScribNet on Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      <span>@scribnet.ai</span>
+    </a>
+    <nav class="foot-links"><a href="/apps.html">Apps</a><a href="/uses.html">Uses</a><a href="/homelab.html">Homelab</a><a href="/guides.html">Guides</a><a href="/prompts.html">Prompts</a></nav>
+    <p>Built by ScribNet + <span class="grad">Sparky</span>.</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
