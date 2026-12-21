@@ -73,6 +73,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://scribnet.io/episodes/openai-agents-go-rogue-senate-passes-chip-export-controls-2026-12-21.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scribnet.io/episodes/ai-acquihires-face-antitrust-review-hsbc-bans-agents-2026-12-20.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
