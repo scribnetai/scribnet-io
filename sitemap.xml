@@ -73,6 +73,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://scribnet.io/episodes/chip-curbs-pass-house-intels-china-opening-apple-zero-day-2026-12-22.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://scribnet.io/episodes/openai-agents-go-rogue-senate-passes-chip-export-controls-2026-12-21.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
