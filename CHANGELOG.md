@@ -1,3 +1,7 @@
+## Dec 25, 2026 — Token usage data refresh (auto)
+
+- Token usage data refreshed: 7,138,224 total tokens (3,700,004 local / 3,438,220 cloud); Muse weekly usage now 13% (was 10%, resets Dec 28, 11:58 PM EST).
+
 ## Dec 24, 2026 — Token usage data refresh (auto)
 
 - Token usage data refreshed: 7,138,224 total tokens (3,700,004 local / 3,438,220 cloud); Muse weekly usage now 10% (was 5%, resets Dec 28, 11:58 PM EST).
