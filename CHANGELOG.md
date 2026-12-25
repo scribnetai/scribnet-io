@@ -1,3 +1,7 @@
+## 2026-12-25 — Weekly build log update
+
+- Added 3 entries to the homepage build log (Dec 19 – Dec 25): SE Command Center briefings and Battlecards updates (Terra Security / Bedrock AgentCore rows, Nutanix Army IDIQ win).
+
 ## Dec 25, 2026 — Token usage data refresh (auto)
 
 - Token usage data refreshed: 7,138,224 total tokens (3,700,004 local / 3,438,220 cloud); Muse weekly usage now 13% (was 10%, resets Dec 28, 11:58 PM EST).
