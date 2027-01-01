@@ -1,3 +1,7 @@
+## 2027-01-01 — Weekly build log update
+
+- Added 1 entry to the homepage build log (Dec 26 – Jan 1): SE Command Center morning briefings (7 items, Monday–Thursday).
+
 ## Jan 1, 2027 — Token usage data refresh (auto)
 
 - Token usage data refreshed: 7,138,224 total tokens (3,700,004 local / 3,438,220 cloud); Muse weekly usage now 11% (was 7%, resets Jan 4, 11:58 PM EST).
